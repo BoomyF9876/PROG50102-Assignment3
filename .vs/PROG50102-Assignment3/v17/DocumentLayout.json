@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\boomy\\Desktop\\projects\\sheridan\\PROG50102-Assignment3\\",
+  "WorkspaceRootPath": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|c:\\users\\boomy\\desktop\\projects\\sheridan\\prog50102-assignment3\\assets\\scripts\\botcontrollerv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\botcontrollerv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\assets\\scripts\\castlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\castlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|c:\\users\\boomy\\desktop\\projects\\sheridan\\prog50102-assignment3\\assets\\scripts\\botcontrollerv4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\assets\\scripts\\botcontrollerv4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\botcontrollerv4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\assets\\scripts\\botcontrollerv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\botcontrollerv3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,33 +22,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BotControllerV4.cs",
-              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\projects\\sheridan\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV4.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV4.cs",
-              "ToolTip": "C:\\Users\\boomy\\Desktop\\projects\\sheridan\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV4.cs",
-              "RelativeToolTip": "Assets\\Scripts\\BotControllerV4.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwBkAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T23:14:42.577Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BotControllerV3.cs",
-              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\projects\\sheridan\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV3.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV3.cs",
-              "ToolTip": "C:\\Users\\boomy\\Desktop\\projects\\sheridan\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV3.cs",
-              "RelativeToolTip": "Assets\\Scripts\\BotControllerV3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "CastleController.cs",
+              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\CastleController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CastleController.cs",
+              "ToolTip": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\CastleController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CastleController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T23:16:05.764Z",
+              "WhenOpened": "2025-11-07T19:23:38.825Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BotControllerV4.cs",
+              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV4.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV4.cs",
+              "ToolTip": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV4.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BotControllerV4.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T23:14:42.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BotControllerV3.cs",
+              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV3.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV3.cs",
+              "ToolTip": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV3.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BotControllerV3.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T23:16:05.764Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 166,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
