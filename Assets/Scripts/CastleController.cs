@@ -8,7 +8,6 @@ public class CastleController : MonoBehaviour
     private int IsWalking = Animator.StringToHash("isWalking");
     private int IsIdle = Animator.StringToHash("isIdle");
     private int IsJumping = Animator.StringToHash("isJumping");
-    [SerializeField] float moveSpeed = 2.5f;
 
     private void Awake()
     {
@@ -24,21 +23,24 @@ public class CastleController : MonoBehaviour
         isWalking = Input.GetKey(KeyCode.Alpha2);
     }
 
+    private void DoAction()
+    {
+        if (Input.GetKeyDown(KeyCode.Alpha3))
+        {
+            animator.SetTrigger(IsJumping);
+        }
+    }
+
     private void Animate()
     {
         animator.SetBool(IsWalking, isWalking);
         animator.SetBool(IsIdle, isIdle);
-        if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            animator.SetTrigger(IsJumping);
-            isIdle = true;
-            isWalking = false;
-        }
     }
 
     public void Update()
     {
         HandleInput();
+        DoAction();
         Animate();
     }
 }

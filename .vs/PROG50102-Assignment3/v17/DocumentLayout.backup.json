@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\assets\\scripts\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\assets\\scripts\\castlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDE8E7E7-F463-9B7B-ADA4-4041121B30F8}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\castlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,31 +39,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GameData.cs",
-              "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\GameData.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GameData.cs",
-              "ToolTip": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\GameData.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GameData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T20:09:59.833Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "CastleController.cs",
               "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\CastleController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CastleController.cs",
               "ToolTip": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\CastleController.cs",
               "RelativeToolTip": "Assets\\Scripts\\CastleController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T19:23:38.825Z"
+              "WhenOpened": "2025-11-07T19:23:38.825Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "BotControllerV4.cs",
               "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV4.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV4.cs",
@@ -79,7 +63,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "BotControllerV3.cs",
               "DocumentMoniker": "C:\\Users\\boomy\\Desktop\\sheridan\\PROG50102\\PROG50102-Assignment3\\Assets\\Scripts\\BotControllerV3.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BotControllerV3.cs",
